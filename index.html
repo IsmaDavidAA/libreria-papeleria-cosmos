@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Librería y Papelería Cosmos, en Cochabamba</title>
   <meta name="description" content="Librería y Papelería Cosmos, en Calle Sucre 863, entre Oquendo y 16 de Julio. Abre también el domingo por la mañana. Teléfono 4 4256818.">
+  <link rel="canonical" href="https://ismadavidaa.github.io/libreria-papeleria-cosmos/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Librería y Papelería Cosmos">
   <meta property="og:description" content="Papelería y librería en Calle Sucre 863. Abre el domingo por la mañana.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_BO">
+  <meta property="og:url" content="https://ismadavidaa.github.io/libreria-papeleria-cosmos/">
   <meta property="og:image" content="https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;550;650&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BookStore","name":"Librería y Papelería Cosmos","description":"Librería.","telephone":"+59144256818","image":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle Sucre No 863 entre Oquendo y, C. 16 de Julio","addressLocality":"Cochabamba","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.39307,"longitude":-66.150094},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"13:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"19"}}
+  {"@context":"https://schema.org","@type":"BookStore","name":"Librería y Papelería Cosmos","url":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/","description":"Librería.","telephone":"+59144256818","image":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle Sucre No 863 entre Oquendo y, C. 16 de Julio","addressLocality":"Cochabamba","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.39307,"longitude":-66.150094},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"13:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"19"}}
   </script>
 </head>
 <body>
@@ -46,7 +48,9 @@
           <li><span>Lista escolar</span><b>a confirmar</b></li>
         </ul>
         <p class="note">Precios de muestra. El libro se pide por título y se confirma por teléfono.</p>
-        <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
+        <div class="hero-cta">
+          <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
+        </div>
       </div>
     </section>
 
@@ -73,9 +77,13 @@
       <div class="day" id="horario">
         <h2>El día</h2>
         <ol class="hours">
-          <li data-days="1,2,3,4,5"><span>Lunes a viernes</span><strong>08:00 – 20:00</strong></li>
-          <li data-day="6"><span>Sábado</span><strong>08:00 – 18:00</strong></li>
-          <li data-day="0"><span>Domingo</span><strong>10:00 – 13:00</strong></li>
+          <li data-day="1" data-open="08:00" data-close="20:00"><span>Lunes</span><strong>08:00 – 20:00</strong></li>
+          <li data-day="2" data-open="08:00" data-close="20:00"><span>Martes</span><strong>08:00 – 20:00</strong></li>
+          <li data-day="3" data-open="08:00" data-close="20:00"><span>Miércoles</span><strong>08:00 – 20:00</strong></li>
+          <li data-day="4" data-open="08:00" data-close="20:00"><span>Jueves</span><strong>08:00 – 20:00</strong></li>
+          <li data-day="5" data-open="08:00" data-close="20:00"><span>Viernes</span><strong>08:00 – 20:00</strong></li>
+          <li data-day="6" data-open="08:00" data-close="18:00"><span>Sábado</span><strong>08:00 – 18:00</strong></li>
+          <li data-day="0" data-open="10:00" data-close="13:00"><span>Domingo</span><strong>10:00 – 13:00</strong></li>
         </ol>
       </div>
       <div class="where" id="donde">
