@@ -7,7 +7,7 @@
   <meta name="description" content="Librería y Papelería Cosmos, en Calle Sucre 863, entre Oquendo y 16 de Julio. Abre también el domingo por la mañana. Teléfono 4 4256818.">
   <link rel="canonical" href="https://ismadavidaa.github.io/libreria-papeleria-cosmos/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#f7f4ee">
+  <meta name="theme-color" content="#faf7ef">
   <meta name="color-scheme" content="light">
   <meta property="og:site_name" content="Librería y Papelería Cosmos">
   <meta property="og:title" content="Librería y Papelería Cosmos">
@@ -22,7 +22,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.className += " js";</script>
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BookStore","@id":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/#tienda","name":"Librería y Papelería Cosmos","url":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/","description":"Librería y papelería. Útiles escolares, material de escritorio y libros por pedido.","telephone":"+59144256818","priceRange":"Bs 12-45","image":["https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg","https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/mostrador.jpg"],"address":{"@type":"PostalAddress","streetAddress":"Calle Sucre No 863 entre Oquendo y, C. 16 de Julio","addressLocality":"Cochabamba","addressCountry":"BO"},"areaServed":{"@type":"City","name":"Cochabamba"},"geo":{"@type":"GeoCoordinates","latitude":-17.39307,"longitude":-66.150094},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=-17.39307,-66.150094","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"13:00"}]}
@@ -30,72 +31,182 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
+
   <header class="top">
-    <a class="brand" href="#inicio">Cosmos</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
-    <nav id="menu">
-      <a href="#mesa">Mesa</a>
-      <a href="#horario">Horario</a>
-      <a href="#donde">Dónde</a>
-      <a class="btn" href="tel:+59144256818">Llamar</a>
-    </nav>
+    <div class="wrap top-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-name">Cosmos</span>
+        <span class="brand-sub">Librería · Papelería</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu">
+        <a href="#mesa">La mesa</a>
+        <a href="#horario">Horario</a>
+        <a href="#donde">Dónde</a>
+        <a class="tel" href="tel:+59144256818">4 4256818</a>
+      </nav>
+    </div>
   </header>
+
   <main id="contenido">
     <section class="hero" id="inicio">
-      <p class="mast">Cosmos</p>
-      <div class="hero-copy">
-        <h1>La lista escolar cabe en el mostrador.</h1>
-        <p>4,3 sobre 19 reseñas. Calle Sucre 863, entre Oquendo y 16 de Julio.</p>
-        <p class="status" data-status aria-live="polite"></p>
-        <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
-      </div>
-      <img src="assets/fachada.jpg" width="1600" height="1200" alt="Fachada de ladrillo y letrero de Librería y Papelería Cosmos">
-    </section>
-
-    <section class="mesa" id="mesa">
-      <h2>Sobre la mesa</h2>
-      <ul class="ledger">
-        <li><span>Cuaderno universitario</span><b>18</b></li>
-        <li><span>Resma de papel</span><b>45</b></li>
-        <li><span>Set de marcadores</span><b>25</b></li>
-        <li><span>Carpeta de archivo</span><b>12</b></li>
-        <li><span>Lista escolar</span><b>a confirmar</b></li>
-      </ul>
-      <p class="note">Precios de muestra. El libro se pide por título y se confirma por teléfono.</p>
-    </section>
-
-    <section class="counter">
-      <h2 class="sr-only">Lo que dicen los clientes</h2>
-      <img src="assets/mostrador.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Marcadores y carpetas en el mostrador de Cosmos">
-      <div>
-        <blockquote><p>Una gran variedad de productos de la mejor calidad a los mejores precios. La atención personalizada hace que sea mi lugar favorito para hacer compras de material de escritorio y escolar.</p><p class="who">Augusto Canedo</p></blockquote>
-        <blockquote><p>Excelente lugar, compre varias cosas, tenian toda mi lista de materiales</p><p class="who">Maria Torrico</p></blockquote>
-        <blockquote><p>Muy buena oferta en papelería y material de escritorio en general. Los precios son bastante accesibles.</p><p class="who">Pablo Mauricio Bustamante Salinas</p></blockquote>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Sucre 863 · Cochabamba</p>
+          <h1>La <span class="mark">lista escolar</span> cabe en el mostrador.</h1>
+          <p class="hero-lede">Útiles, material de escritorio y libros por pedido. Abrimos también el domingo por la mañana.</p>
+          <div class="hero-facts">
+            <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4,3 sobre 19 reseñas</p>
+            <p class="status" data-status aria-live="polite"></p>
+          </div>
+          <div class="hero-cta">
+            <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
+            <a class="link-underline" href="#donde">Cómo llegar <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="photo-card reveal">
+          <img src="assets/fachada.jpg" width="1600" height="1200" fetchpriority="high" decoding="async" alt="Fachada de ladrillo y letrero de Librería y Papelería Cosmos">
+          <figcaption><span class="cap-tag">Sucre 863</span> La fachada de ladrillo, entre Oquendo y 16 de Julio.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="day" id="horario">
-      <h2>También el domingo</h2>
-      <ol class="hours">
-        <li data-days="1,2,3,4,5"><span>Lunes a viernes</span><strong>08:00 – 20:00</strong></li>
-        <li data-day="6"><span>Sábado</span><strong>08:00 – 18:00</strong></li>
-        <li data-day="0"><span>Domingo</span><strong>10:00 – 13:00</strong></li>
-      </ol>
+    <section class="band" id="mesa">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="tab">01</span> La mesa</p>
+          <h2>Sobre la mesa</h2>
+          <p class="section-lede">Una referencia de precios para que sepas qué esperar antes de venir.</p>
+        </div>
+        <ul class="tags">
+          <li class="tag reveal">
+            <span class="tag-num">01</span>
+            <span class="tag-name">Cuaderno universitario</span>
+            <span class="tag-price"><span class="cur">Bs</span>18</span>
+          </li>
+          <li class="tag reveal">
+            <span class="tag-num">02</span>
+            <span class="tag-name">Resma de papel</span>
+            <span class="tag-price"><span class="cur">Bs</span>45</span>
+          </li>
+          <li class="tag reveal">
+            <span class="tag-num">03</span>
+            <span class="tag-name">Set de marcadores</span>
+            <span class="tag-price"><span class="cur">Bs</span>25</span>
+          </li>
+          <li class="tag reveal">
+            <span class="tag-num">04</span>
+            <span class="tag-name">Carpeta de archivo</span>
+            <span class="tag-price"><span class="cur">Bs</span>12</span>
+          </li>
+          <li class="tag tag--ask reveal">
+            <span class="tag-num">05</span>
+            <span class="tag-name">Lista escolar</span>
+            <span class="tag-price">a confirmar en el mostrador</span>
+          </li>
+        </ul>
+        <p class="fine">Precios de muestra. El libro se pide por título y se confirma por teléfono.</p>
+      </div>
     </section>
 
-    <section class="where" id="donde">
-      <h2>Sucre 863</h2>
-      <p>Entre Oquendo y C. 16 de Julio, Cochabamba. Plus code JR4X+QX.</p>
-      <p class="phone"><a href="tel:+59144256818">4 4256818</a></p>
-      <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.39307,-66.150094">Cómo llegar</a>
-      <iframe title="Mapa de Librería y Papelería Cosmos" src="https://maps.google.com/maps?q=-17.39307,-66.150094&amp;z=17&amp;output=embed" loading="lazy"></iframe>
+    <section class="band band-brick">
+      <div class="wrap counter">
+        <div class="counter-media reveal">
+          <img src="assets/mostrador.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Marcadores y carpetas en el mostrador de Cosmos">
+          <p class="caption">Marcadores, carpetas y de todo un poco.</p>
+        </div>
+        <div class="counter-notes reveal">
+          <p class="eyebrow eyebrow--light"><span class="tab">02</span> Lo que dicen</p>
+          <h2 class="sr-only">Reseñas de clientes</h2>
+          <div class="notes">
+            <blockquote class="note note--a">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <p>Una gran variedad de productos de la mejor calidad a los mejores precios. La atención personalizada hace que sea mi lugar favorito para hacer compras de material de escritorio y escolar.</p>
+              <cite>Augusto Canedo</cite>
+            </blockquote>
+            <blockquote class="note note--b">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <p>Excelente lugar, compre varias cosas, tenian toda mi lista de materiales</p>
+              <cite>Maria Torrico</cite>
+            </blockquote>
+            <blockquote class="note note--c">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <p>Muy buena oferta en papelería y material de escritorio en general. Los precios son bastante accesibles.</p>
+              <cite>Pablo Mauricio Bustamante Salinas</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-2" id="horario">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="tab">03</span> Horario</p>
+          <h2>También el domingo</h2>
+          <p class="section-lede">Horario en hora de Cochabamba. El estado de arriba se actualiza solo.</p>
+        </div>
+        <ol class="week reveal">
+          <li data-day="1" data-open="08:00" data-close="20:00" aria-label="Lunes, de 08:00 a 20:00">
+            <span class="w-d" aria-hidden="true">L</span>
+            <span class="w-t" aria-hidden="true"><span>08:00</span><span class="sep">–</span><span>20:00</span></span>
+          </li>
+          <li data-day="2" data-open="08:00" data-close="20:00" aria-label="Martes, de 08:00 a 20:00">
+            <span class="w-d" aria-hidden="true">M</span>
+            <span class="w-t" aria-hidden="true"><span>08:00</span><span class="sep">–</span><span>20:00</span></span>
+          </li>
+          <li data-day="3" data-open="08:00" data-close="20:00" aria-label="Miércoles, de 08:00 a 20:00">
+            <span class="w-d" aria-hidden="true">X</span>
+            <span class="w-t" aria-hidden="true"><span>08:00</span><span class="sep">–</span><span>20:00</span></span>
+          </li>
+          <li data-day="4" data-open="08:00" data-close="20:00" aria-label="Jueves, de 08:00 a 20:00">
+            <span class="w-d" aria-hidden="true">J</span>
+            <span class="w-t" aria-hidden="true"><span>08:00</span><span class="sep">–</span><span>20:00</span></span>
+          </li>
+          <li data-day="5" data-open="08:00" data-close="20:00" aria-label="Viernes, de 08:00 a 20:00">
+            <span class="w-d" aria-hidden="true">V</span>
+            <span class="w-t" aria-hidden="true"><span>08:00</span><span class="sep">–</span><span>20:00</span></span>
+          </li>
+          <li data-day="6" data-open="08:00" data-close="18:00" aria-label="Sábado, de 08:00 a 18:00">
+            <span class="w-d" aria-hidden="true">S</span>
+            <span class="w-t" aria-hidden="true"><span>08:00</span><span class="sep">–</span><span>18:00</span></span>
+          </li>
+          <li data-day="0" data-open="10:00" data-close="13:00" aria-label="Domingo, de 10:00 a 13:00">
+            <span class="w-d" aria-hidden="true">D</span>
+            <span class="w-t" aria-hidden="true"><span>10:00</span><span class="sep">–</span><span>13:00</span></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" id="donde">
+      <div class="wrap place">
+        <div class="reveal">
+          <p class="eyebrow"><span class="tab">04</span> Dónde</p>
+          <h2>Sucre 863</h2>
+          <p class="addr">
+            Entre Oquendo y C. 16 de Julio
+            <span>Cochabamba · Plus code JR4X+QX</span>
+          </p>
+          <p class="phone"><a href="tel:+59144256818">4 4256818</a></p>
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.39307,-66.150094">Cómo llegar</a>
+        </div>
+        <div class="map-shell reveal">
+          <iframe title="Mapa de Librería y Papelería Cosmos" src="https://maps.google.com/maps?q=-17.39307,-66.150094&amp;z=17&amp;output=embed" loading="lazy"></iframe>
+          <a class="map-chip" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.39307,-66.150094">Abrir en Maps <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </section>
   </main>
+
   <footer>
-    <p>Librería y Papelería Cosmos, Calle Sucre No 863, Cochabamba</p>
-    <p>Horario, teléfono, dirección, reseñas y fotos salen de la ficha de Google. La mesa de precios es una muestra.</p>
+    <div class="wrap footer-inner">
+      <p><strong>Librería y Papelería Cosmos</strong><br>Calle Sucre No 863, Cochabamba</p>
+      <p>Horario, teléfono, dirección, reseñas y fotos salen de la ficha de Google. La mesa de precios es una muestra.</p>
+    </div>
   </footer>
-  <a class="call-float" href="tel:+59144256818">Llamar</a>
+
+  <a class="call-float" href="tel:+59144256818">Llamar al 4 4256818</a>
   <script src="script.js"></script>
 </body>
 </html>
