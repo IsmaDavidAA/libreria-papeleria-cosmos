@@ -5,21 +5,31 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Librería y Papelería Cosmos, en Cochabamba</title>
   <meta name="description" content="Librería y Papelería Cosmos, en Calle Sucre 863, entre Oquendo y 16 de Julio. Abre también el domingo por la mañana. Teléfono 4 4256818.">
+  <link rel="canonical" href="https://ismadavidaa.github.io/libreria-papeleria-cosmos/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f7f4ee">
+  <meta name="color-scheme" content="light">
+  <meta property="og:site_name" content="Librería y Papelería Cosmos">
   <meta property="og:title" content="Librería y Papelería Cosmos">
   <meta property="og:description" content="Papelería y librería en Calle Sucre 863. Abre el domingo por la mañana.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_BO">
+  <meta property="og:url" content="https://ismadavidaa.github.io/libreria-papeleria-cosmos/">
   <meta property="og:image" content="https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="Fachada de ladrillo y letrero de Librería y Papelería Cosmos">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BookStore","name":"Librería y Papelería Cosmos","description":"Librería.","telephone":"+59144256818","image":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle Sucre No 863 entre Oquendo y, C. 16 de Julio","addressLocality":"Cochabamba","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.39307,"longitude":-66.150094},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"13:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"19"}}
+  {"@context":"https://schema.org","@type":"BookStore","@id":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/#tienda","name":"Librería y Papelería Cosmos","url":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/","description":"Librería y papelería. Útiles escolares, material de escritorio y libros por pedido.","telephone":"+59144256818","priceRange":"Bs 12-45","image":["https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg","https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/mostrador.jpg"],"address":{"@type":"PostalAddress","streetAddress":"Calle Sucre No 863 entre Oquendo y, C. 16 de Julio","addressLocality":"Cochabamba","addressCountry":"BO"},"areaServed":{"@type":"City","name":"Cochabamba"},"geo":{"@type":"GeoCoordinates","latitude":-17.39307,"longitude":-66.150094},"hasMap":"https://www.google.com/maps/dir/?api=1&destination=-17.39307,-66.150094","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"13:00"}]}
   </script>
 </head>
 <body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="top">
     <a class="brand" href="#inicio">Cosmos</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
@@ -30,13 +40,13 @@
       <a class="btn" href="tel:+59144256818">Llamar</a>
     </nav>
   </header>
-  <main>
+  <main id="contenido">
     <section class="hero" id="inicio">
       <p class="mast">Cosmos</p>
       <div class="hero-copy">
         <h1>La lista escolar cabe en el mostrador.</h1>
         <p>4,3 sobre 19 reseñas. Calle Sucre 863, entre Oquendo y 16 de Julio.</p>
-        <p class="status" data-status>Consultando el horario…</p>
+        <p class="status" data-status aria-live="polite"></p>
         <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
       </div>
       <img src="assets/fachada.jpg" width="1600" height="1200" alt="Fachada de ladrillo y letrero de Librería y Papelería Cosmos">
@@ -55,7 +65,8 @@
     </section>
 
     <section class="counter">
-      <img src="assets/mostrador.jpg" width="1600" height="1200" alt="Marcadores y carpetas en el mostrador de Cosmos">
+      <h2 class="sr-only">Lo que dicen los clientes</h2>
+      <img src="assets/mostrador.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Marcadores y carpetas en el mostrador de Cosmos">
       <div>
         <blockquote><p>Una gran variedad de productos de la mejor calidad a los mejores precios. La atención personalizada hace que sea mi lugar favorito para hacer compras de material de escritorio y escolar.</p><p class="who">Augusto Canedo</p></blockquote>
         <blockquote><p>Excelente lugar, compre varias cosas, tenian toda mi lista de materiales</p><p class="who">Maria Torrico</p></blockquote>

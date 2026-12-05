@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ismadavidaa.github.io/libreria-papeleria-cosmos/sitemap.xml
