@@ -75,69 +75,127 @@ function renderStatus() {
     row.classList.toggle("is-today", isToday);
     if (isToday) row.setAttribute("aria-current", "date");
     else row.removeAttribute("aria-current");
+    row.style.setProperty("--now", mins / 60);
+    row.classList.toggle("is-open", isToday && result.open);
   });
 }
 
-function setupHeader() {
-  const toggle = document.querySelector(".nav-toggle");
-  const menu = document.querySelector("#menu");
-  const top = document.querySelector(".top");
-  const hero = document.querySelector(".hero");
-  const cue = hero ? hero.querySelector(".hero-cta") : null;
-  const float = document.querySelector(".call-float");
-
-  if (toggle && menu) {
-    const setOpen = (open) => {
-      menu.classList.toggle("is-open", open);
-      toggle.setAttribute("aria-expanded", String(open));
-    };
-    toggle.addEventListener("click", () => setOpen(!menu.classList.contains("is-open")));
-    menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setOpen(false)));
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && menu.classList.contains("is-open")) {
-        setOpen(false);
-        toggle.focus();
-      }
-    });
-    window.addEventListener("resize", () => {
-      if (window.innerWidth > 860) setOpen(false);
-    });
-  }
-
-  const onScroll = () => {
-    if (top) top.classList.toggle("is-stuck", window.scrollY > 8);
-    if (float && cue) {
-      float.classList.toggle("is-visible", cue.getBoundingClientRect().bottom < 72);
-    }
-  };
-
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("hashchange", onScroll);
-  onScroll();
-}
-
-function setupReveal() {
-  const items = document.querySelectorAll(".reveal");
-  if (!items.length) return;
-
+/* Probador de marcadores: los trazos se guardan en proporción al ancho y
+   alto de la portada para poder redibujarlos si cambia el tamaño. */
+function setupPad() {
+  const pad = document.querySelector(".pad");
+  const ctx = pad.getContext("2d");
+  const pens = [...document.querySelectorAll("[data-pen]")];
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduced || !("IntersectionObserver" in window)) {
-    items.forEach((el) => el.classList.add("in"));
-    return;
+  let strokes = [];
+  let pen = pens.find((p) => p.getAttribute("aria-pressed") === "true");
+  let active = null;
+  let w = 0;
+  let h = 0;
+
+  function segment(stroke, i) {
+    const p = stroke.points;
+    const at = (n) => [p[n][0] * w, p[n][1] * h];
+    const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    ctx.strokeStyle = stroke.color;
+    ctx.lineWidth = stroke.width;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    const now = at(i);
+    const prev = at(Math.max(0, i - 1));
+    const start = i > 1 ? mid(at(i - 2), prev) : prev;
+    const end = i > 0 ? mid(prev, now) : now;
+    ctx.moveTo(start[0], start[1]);
+    ctx.quadraticCurveTo(prev[0], prev[1], end[0], end[1]);
+    ctx.stroke();
   }
 
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("in");
-      io.unobserve(entry.target);
-    });
-  }, { rootMargin: "0px 0px -12% 0px", threshold: 0.12 });
+  function redraw() {
+    const box = pad.getBoundingClientRect();
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    w = box.width;
+    h = box.height;
+    pad.width = Math.round(w * ratio);
+    pad.height = Math.round(h * ratio);
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    strokes.forEach((s) => s.points.forEach((_, i) => segment(s, i)));
+  }
 
-  items.forEach((el) => io.observe(el));
+  /* Garabatos de muestra, como los que ya trae la hoja de prueba. */
+  function samples() {
+    const small = w < 760;
+    const rows = small
+      ? [[pens[0], 0.12, 0.55, 0.575], [pens[1], 0.46, 0.88, 0.63]]
+      : [[pens[0], 0.56, 0.78, 0.57], [pens[1], 0.7, 0.95, 0.66], [pens[2], 0.54, 0.69, 0.71], [pens[5], 0.82, 0.93, 0.555]];
+    return rows.map(([p, from, to, y], n) => {
+      const points = [];
+      const turns = small ? 3 : 5 + n;
+      for (let i = 0; i <= 90; i++) {
+        const t = i / 90;
+        const a = t * turns * Math.PI * 2;
+        points.push([from + (to - from) * t + (Math.cos(a) * 20) / w, y + (Math.sin(a) * (small ? 16 : 30)) / h]);
+      }
+      return { color: p.dataset.pen, width: Number(p.dataset.width), points };
+    });
+  }
+
+  function play(list) {
+    if (reduced) {
+      strokes = list;
+      redraw();
+      return;
+    }
+    let s = 0;
+    let i = 0;
+    strokes = list.map((x) => ({ ...x, points: [] }));
+    const mine = strokes;
+    (function step() {
+      if (strokes !== mine || s >= list.length) return;
+      for (let k = 0; k < 3 && i < list[s].points.length; k++, i++) {
+        mine[s].points.push(list[s].points[i]);
+        segment(mine[s], i);
+      }
+      if (i >= list[s].points.length) {
+        s++;
+        i = 0;
+      }
+      requestAnimationFrame(step);
+    })();
+  }
+
+  pens.forEach((p) => p.addEventListener("click", () => {
+    pen = p;
+    pens.forEach((other) => other.setAttribute("aria-pressed", String(other === p)));
+  }));
+  document.querySelector("[data-wipe]").addEventListener("click", () => {
+    strokes = [];
+    redraw();
+  });
+
+  const point = (e) => {
+    const box = pad.getBoundingClientRect();
+    return [(e.clientX - box.left) / w, (e.clientY - box.top) / h];
+  };
+  pad.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    active = { color: pen.dataset.pen, width: Number(pen.dataset.width), points: [point(e)] };
+    strokes.push(active);
+    pad.setPointerCapture(e.pointerId);
+    segment(active, 0);
+  });
+  pad.addEventListener("pointermove", (e) => {
+    if (!active) return;
+    active.points.push(point(e));
+    segment(active, active.points.length - 1);
+  });
+  ["pointerup", "pointercancel"].forEach((type) => pad.addEventListener(type, () => { active = null; }));
+
+  redraw();
+  new ResizeObserver(redraw).observe(pad);
+  play(samples());
 }
 
 renderStatus();
-setupHeader();
-setupReveal();
+setupPad();
 setInterval(renderStatus, 60000);

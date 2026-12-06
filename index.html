@@ -6,6 +6,7 @@
   <title>Librería y Papelería Cosmos, en Cochabamba</title>
   <meta name="description" content="Librería y Papelería Cosmos, en Calle Sucre 863, entre Oquendo y 16 de Julio. Abre también el domingo por la mañana. Teléfono 4 4256818.">
   <link rel="canonical" href="https://ismadavidaa.github.io/libreria-papeleria-cosmos/">
+  <meta name="theme-color" content="#12263a">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Librería y Papelería Cosmos">
   <meta property="og:description" content="Papelería y librería en Calle Sucre 863. Abre el domingo por la mañana.">
@@ -15,91 +16,132 @@
   <meta property="og:image" content="https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;550;650&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BookStore","name":"Librería y Papelería Cosmos","url":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/","description":"Librería.","telephone":"+59144256818","image":"https://ismadavidaa.github.io/libreria-papeleria-cosmos/assets/fachada.jpg","address":{"@type":"PostalAddress","streetAddress":"Calle Sucre No 863 entre Oquendo y, C. 16 de Julio","addressLocality":"Cochabamba","addressCountry":"BO"},"geo":{"@type":"GeoCoordinates","latitude":-17.39307,"longitude":-66.150094},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"13:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"19"}}
   </script>
 </head>
 <body>
-  <header class="top">
-    <a class="brand" href="#inicio">Cosmos</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
-    <nav id="menu">
-      <a href="#mesa">Mesa</a>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="hero" id="inicio">
+    <canvas class="pad" aria-hidden="true"></canvas>
+    <nav aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#mostrador">Mostrador</a>
       <a href="#horario">Horario</a>
-      <a href="#donde">Dónde</a>
-      <a class="btn" href="tel:+59144256818">Llamar</a>
+      <a href="#donde">Cómo llegar</a>
     </nav>
+    <h1>
+      <svg class="swoosh" viewBox="40 20 910 612" aria-hidden="true"><path fill="#5b7f93" d="M322 75C200 60 55 70 52 150C50 220 130 290 240 330C380 400 500 440 620 490C580 525 500 560 420 558C320 555 240 480 207 402C230 540 330 620 450 620C560 620 650 595 680 560C720 530 740 495 752 460C600 420 480 380 340 318C230 270 150 210 150 160C150 115 200 98 295 97Z"/><path fill="#17b8a6" d="M222 215C270 90 370 33 490 33C640 33 740 150 770 268C720 160 620 98 510 98C440 98 390 130 355 172L640 285C800 350 935 440 935 530C930 590 860 605 780 600C640 592 480 545 385 510C500 545 640 570 760 572C830 570 840 510 820 470C790 400 700 360 560 315C440 275 330 235 222 215Z"/></svg>
+      <span><b>COSMOS</b><small>Librería - Papelería</small></span>
+    </h1>
+    <div class="hero-copy">
+      <p class="lede">Toda tu lista de materiales en un solo mostrador, también el domingo.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
+        <a class="btn btn-line" href="#donde">Calle Sucre 863</a>
+      </div>
+      <p class="status" data-status></p>
+    </div>
+    <div class="stand">
+      <p>Elige un marcador y raya la página. <button type="button" data-wipe>Hoja nueva</button></p>
+      <div class="pens" role="group" aria-label="Marcadores para probar">
+        <button type="button" class="pen" style="--pen:#f7ee2e" data-pen="#f7ee2e" data-width="26" aria-pressed="false" aria-label="Marcador amarillo"><span>COSMOS</span></button>
+        <button type="button" class="pen" style="--pen:#ff86c3" data-pen="#ff86c3" data-width="26" aria-pressed="true" aria-label="Marcador rosado"><span>COSMOS</span></button>
+        <button type="button" class="pen" style="--pen:#83e3c4" data-pen="#83e3c4" data-width="26" aria-pressed="false" aria-label="Marcador menta"><span>COSMOS</span></button>
+        <button type="button" class="pen" style="--pen:#c6abf2" data-pen="#c6abf2" data-width="26" aria-pressed="false" aria-label="Marcador lila"><span>COSMOS</span></button>
+        <button type="button" class="pen" style="--pen:#ffb066" data-pen="#ffb066" data-width="26" aria-pressed="false" aria-label="Marcador naranja"><span>COSMOS</span></button>
+        <button type="button" class="pen fine" style="--pen:#12263a" data-pen="#12263a" data-width="6" aria-pressed="false" aria-label="Marcador azul noche"><span>COSMOS</span></button>
+      </div>
+    </div>
   </header>
-  <main>
-    <section class="hero" id="inicio">
-      <img src="assets/mostrador.jpg" width="1600" height="1200" alt="Marcadores y carpetas en el mostrador de Cosmos">
-      <div class="ticket" id="mesa">
-        <p class="role">Librería y papelería</p>
-        <h1>Toda la lista.</h1>
-        <p class="lede">Calle Sucre 863, entre Oquendo y 16 de Julio. 4,3 sobre 19 reseñas. El domingo abre por la mañana.</p>
-        <p class="status" data-status>Consultando el horario…</p>
-        <ul class="prices">
-          <li><span>Cuaderno universitario</span><b>18</b></li>
-          <li><span>Resma de papel</span><b>45</b></li>
-          <li><span>Set de marcadores</span><b>25</b></li>
-          <li><span>Carpeta de archivo</span><b>12</b></li>
-          <li><span>Lista escolar</span><b>a confirmar</b></li>
+
+  <main id="contenido">
+    <section class="signs" id="servicios">
+      <h2>Lo dicen los carteles de la puerta</h2>
+      <div class="signs-row">
+        <article>
+          <h3 class="plast" aria-label="Plastificados"><i class="g">P</i><i class="g">L</i><i class="g">A</i><i class="g">S</i><i class="r">T</i><i class="r">I</i><i class="y">F</i><i class="y">I</i><i class="p">C</i><i class="p">A</i><i class="g">D</i><i class="g">O</i><i class="g">S</i></h3>
+          <p>Trae el documento que quieres proteger. Si es más grande que una hoja, llama antes y pregunta por el tamaño.</p>
+        </article>
+        <article>
+          <h3 class="plot"><span>Rollo de papel para plotter</span></h3>
+          <p>Para planos y láminas. Ten a mano el ancho que usa tu plotter cuando llames.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="counter" id="mostrador">
+      <div class="counter-head">
+        <h2>Un vistazo al mostrador</h2>
+        <p>Es una parte de lo que hay. Si buscas algo puntual o un libro por título, pregunta por teléfono.</p>
+      </div>
+      <div class="scene">
+        <img src="assets/mostrador.jpg" width="1600" height="1200" loading="lazy" alt="Mostrador de Cosmos con una torre de resaltadores, bloques de plastoformo, archivadores, pegamentos y marcadores">
+        <ul>
+          <li style="left:38%;top:7%">Plastoformo</li>
+          <li style="left:83%;top:10%">Archivadores</li>
+          <li style="left:82%;top:26%">Pegamentos</li>
+          <li style="left:31%;top:54%">Resaltadores</li>
+          <li style="left:13%;top:47%">Pegamento en barra</li>
+          <li style="left:50%;top:86%">Marcadores finos</li>
+          <li style="left:85%;top:89%">Marcadores gruesos</li>
         </ul>
-        <p class="note">Precios de muestra. El libro se pide por título y se confirma por teléfono.</p>
-        <div class="hero-cta">
-          <a class="btn" href="tel:+59144256818">Llamar al 4 4256818</a>
+      </div>
+    </section>
+
+    <section class="words" aria-label="Reseñas de clientes">
+      <figure class="lead">
+        <blockquote>Excelente lugar, compré varias cosas, tenían toda mi lista de materiales</blockquote>
+        <figcaption>Maria Torrico</figcaption>
+      </figure>
+      <figure>
+        <blockquote>Una gran variedad de productos de la mejor calidad a los mejores precios. La atención personalizada hace que sea mi lugar favorito para hacer compras de material de escritorio y escolar.</blockquote>
+        <figcaption>Augusto Canedo</figcaption>
+      </figure>
+      <figure>
+        <blockquote>Muy buena oferta en papelería y material de escritorio en general. Los precios son bastante accesibles.</blockquote>
+        <figcaption>Pablo Mauricio Bustamante Salinas</figcaption>
+      </figure>
+      <p class="score"><b>4,3</b> de 5 en Google, con 19 reseñas</p>
+    </section>
+
+    <section class="hours" id="horario">
+      <div>
+        <h2>Abierto los siete días</h2>
+        <p>¿Te acordaste el domingo de la tarea del lunes? Hay tiempo hasta las 13:00.</p>
+      </div>
+      <ol>
+          <li data-day="1" data-open="08:00" data-close="20:00" style="--from:8;--to:20"><span>Lunes</span><div class="bar"><strong>08:00 – 20:00</strong></div></li>
+          <li data-day="2" data-open="08:00" data-close="20:00" style="--from:8;--to:20"><span>Martes</span><div class="bar"><strong>08:00 – 20:00</strong></div></li>
+          <li data-day="3" data-open="08:00" data-close="20:00" style="--from:8;--to:20"><span>Miércoles</span><div class="bar"><strong>08:00 – 20:00</strong></div></li>
+          <li data-day="4" data-open="08:00" data-close="20:00" style="--from:8;--to:20"><span>Jueves</span><div class="bar"><strong>08:00 – 20:00</strong></div></li>
+          <li data-day="5" data-open="08:00" data-close="20:00" style="--from:8;--to:20"><span>Viernes</span><div class="bar"><strong>08:00 – 20:00</strong></div></li>
+          <li data-day="6" data-open="08:00" data-close="18:00" style="--from:8;--to:18"><span>Sábado</span><div class="bar"><strong>08:00 – 18:00</strong></div></li>
+          <li data-day="0" data-open="10:00" data-close="13:00" style="--from:10;--to:13"><span>Domingo</span><div class="bar"><strong>10:00 – 13:00</strong></div></li>
+      </ol>
+    </section>
+
+    <section class="place" id="donde">
+      <img src="assets/fachada.jpg" width="1600" height="1200" loading="lazy" alt="Fachada de Cosmos: letrero blanco y turquesa sobre una pared de ladrillo, con dos columnas azules a los lados de la puerta">
+      <div class="place-copy">
+        <h2>Calle Sucre 863</h2>
+        <p>Entre Oquendo y 16 de Julio. Busca la pared de ladrillo y las dos columnas azules a los lados de la puerta.</p>
+        <div class="actions">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.39307,-66.150094" target="_blank" rel="noopener">Abrir la ruta</a>
+          <a class="btn btn-line" href="tel:+59144256818">Llamar al 4 4256818</a>
         </div>
-      </div>
-    </section>
-
-    <section class="street">
-      <img src="assets/fachada.jpg" width="1600" height="1200" alt="Fachada de ladrillo y letrero de Librería y Papelería Cosmos">
-    </section>
-
-    <section class="voices">
-      <blockquote class="lead">
-        <p>Excelente lugar, compre varias cosas, tenian toda mi lista de materiales</p>
-        <p class="who">Maria Torrico</p>
-      </blockquote>
-      <blockquote>
-        <p>Una gran variedad de productos de la mejor calidad a los mejores precios. La atención personalizada hace que sea mi lugar favorito para hacer compras de material de escritorio y escolar.</p>
-        <p class="who">Augusto Canedo</p>
-      </blockquote>
-      <blockquote>
-        <p>Muy buena oferta en papelería y material de escritorio en general. Los precios son bastante accesibles.</p>
-        <p class="who">Pablo Mauricio Bustamante Salinas</p>
-      </blockquote>
-    </section>
-
-    <section class="visit">
-      <div class="day" id="horario">
-        <h2>El día</h2>
-        <ol class="hours">
-          <li data-day="1" data-open="08:00" data-close="20:00"><span>Lunes</span><strong>08:00 – 20:00</strong></li>
-          <li data-day="2" data-open="08:00" data-close="20:00"><span>Martes</span><strong>08:00 – 20:00</strong></li>
-          <li data-day="3" data-open="08:00" data-close="20:00"><span>Miércoles</span><strong>08:00 – 20:00</strong></li>
-          <li data-day="4" data-open="08:00" data-close="20:00"><span>Jueves</span><strong>08:00 – 20:00</strong></li>
-          <li data-day="5" data-open="08:00" data-close="20:00"><span>Viernes</span><strong>08:00 – 20:00</strong></li>
-          <li data-day="6" data-open="08:00" data-close="18:00"><span>Sábado</span><strong>08:00 – 18:00</strong></li>
-          <li data-day="0" data-open="10:00" data-close="13:00"><span>Domingo</span><strong>10:00 – 13:00</strong></li>
-        </ol>
-      </div>
-      <div class="where" id="donde">
-        <h2>Sucre 863</h2>
-        <p>Entre Oquendo y C. 16 de Julio, Cochabamba. Plus code JR4X+QX.</p>
-        <p class="phone"><a href="tel:+59144256818">4 4256818</a></p>
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=-17.39307,-66.150094">Cómo llegar</a>
       </div>
     </section>
     <iframe title="Mapa de Librería y Papelería Cosmos" src="https://maps.google.com/maps?q=-17.39307,-66.150094&amp;z=17&amp;output=embed" loading="lazy"></iframe>
   </main>
+
   <footer>
-    <p>Librería y Papelería Cosmos, Calle Sucre No 863, Cochabamba</p>
-    <p>Horario, teléfono, dirección, reseñas y fotos salen de la ficha de Google. La mesa de precios es una muestra.</p>
+    <p>Librería y Papelería Cosmos</p>
+    <p>Calle Sucre 863, Cochabamba</p>
   </footer>
-  <a class="call-float" href="tel:+59144256818">Llamar</a>
+  <a class="call" href="tel:+59144256818">Llamar al 4 4256818</a>
   <script src="script.js"></script>
 </body>
 </html>
